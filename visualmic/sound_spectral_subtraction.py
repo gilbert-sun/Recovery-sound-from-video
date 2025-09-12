@@ -32,7 +32,7 @@ def get_soud_spec_sub(sound: np.array, qtl=0.5):
     st_mags[:, t] = np.maximum(st_mags[:, t], 0.0)
 
   st_mags = np.sqrt(st_mags)
-  newst = np.multiply(st_mags, 1j * st_angles)
+  newst = st_mags * np.exp(1j * st_angles)
 
   _, new_sound = signal.istft(newst)
 
