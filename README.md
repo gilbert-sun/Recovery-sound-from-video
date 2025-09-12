@@ -9,6 +9,10 @@ Our code is based on the original [MATLAB version](http://people.csail.mit.edu/m
 
 ```
 python video2sound.py [-h] [-o OUTPUT] [-s SAMPLING_RATE] input_video
+
+python video2sound.py -s 60 /home/gilbert11/Downloads/2025-0331-makita-vaccume/2025-07-27-120fps-1080p-200m.mp4
+
+python video2sound.py -s 60 -i /home/gilbert11/Downloads/2025-0331-makita-vaccume/2025-07-27-120fps-1080p-200m.mp4 -o /home/gilbert11/Downloads/2025-0331-makita-vaccume/result/2025-07-27-120fps-1080p-200m/sound.wav
 ```
 
 ```
