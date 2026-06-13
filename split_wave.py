@@ -59,8 +59,8 @@ if __name__ == '__main__':
         use_soundfile = False
 
     # ==== 可修改參數 ====
-    N_PARTS = 2   # 請在這裡設定要切成幾等分
-    INPUT_DIR = Path("/media/gilbert11/2Tssd_mx2000/result_good/wave_data")
+    N_PARTS = 7   # 請在這裡設定要切成幾等分
+    INPUT_DIR = Path("/media/gilbert11/1Tnvme/wave_data_vic_20250921_air_leak3")
     # ==================
 
     OUT_DIR = INPUT_DIR / f"splits_{N_PARTS}"
