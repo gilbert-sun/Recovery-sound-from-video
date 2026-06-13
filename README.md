@@ -32,6 +32,8 @@ optional arguments:
 
 [Antonio Musolino](https://github.com/antoniomuso/) and [Davide Sforza](https://github.com/dsforza96).
 
+## Google Doc Ref
+** https://drive.google.com/drive/folders/1myG8m8Fiyv8Sx4BA6PH6nfL0hhDz4Mi5?usp=drive_link 
 
 ## References
 
